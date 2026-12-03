@@ -13,7 +13,13 @@
     "https://woodencork.com/products/wild-turkey-12-year-old-1991-gold-foil-kentucky-straight-bourbon-whiskey-750ml": true,
     "https://www.missionliquor.com/products/wild-turkey-masters-keep-beacon-750ml": true,
     "https://bittersandbottles.com/products/king-of-kentucky-17-year-single-barrel-bourbon-1": true,
-    "https://bittersandbottles.com/products/king-of-kentucky-17-year-single-barrel-bourbon": true
+    "https://bittersandbottles.com/products/king-of-kentucky-17-year-single-barrel-bourbon": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-5": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-4": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-3": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-2": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-1": true,
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon": true
   },
   "last_heartbeat": "2026-11-30",
   "last_update_id": 692807866,
@@ -24,7 +30,7 @@
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1399.99
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -40,7 +46,7 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 789.0
+      "price": 849.99
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -48,7 +54,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -60,11 +66,11 @@
     },
     "13th Colony Double Oaked": {
       "available": true,
-      "price": 874.99
+      "price": 699.99
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 679.95
+      "price": 799.99
     },
     "Mugen Kuko": {
       "available": false,
@@ -75,23 +81,23 @@
       "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 979.0
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
-      "price": 599.99
+      "price": 499.99
     },
     "Four Roses Limited Edition 2026": {
       "available": true,
-      "price": 399.99
+      "price": 250.0
     },
     "Evan Williams 23 Year (2026)": {
       "available": true,
       "price": 799.99
     }
   },
-  "suggest_cursor": 33,
+  "suggest_cursor": 1,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -116,7 +122,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 11483,
+    "barrelshoppe.com": 11484,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -142,9 +148,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-03T01:40:20+00:00",
+    "utc": "2026-12-03T01:45:26+00:00",
     "version": "5.4.2",
-    "duration_s": 168.1,
+    "duration_s": 179.0,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -157,8 +163,8 @@
     "dark_1_day_plus": [
       "Barrel Shoppe"
     ],
-    "alerts_found": 0,
-    "alerts_sent": 0,
+    "alerts_found": 6,
+    "alerts_sent": 6,
     "early_warnings": 0,
     "early_warnings_sent": 0,
     "throttle_hits": 0,
@@ -168,40 +174,40 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 47,
-        "in_stock": 42,
+        "listings": 37,
+        "in_stock": 32,
         "under_cap": 0,
         "low_in_stock": 1449.99
       },
       "George T. Stagg (GTS)": {
-        "listings": 64,
-        "in_stock": 49,
+        "listings": 43,
+        "in_stock": 24,
         "under_cap": 0,
-        "low_in_stock": 789.0
+        "low_in_stock": 849.99
       },
       "William Larue Weller (WLW)": {
-        "listings": 54,
-        "in_stock": 46,
+        "listings": 32,
+        "in_stock": 16,
         "under_cap": 0,
         "low_in_stock": 1249.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 17,
-        "in_stock": 10,
+        "listings": 10,
+        "in_stock": 7,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 24,
-        "in_stock": 19,
+        "listings": 21,
+        "in_stock": 12,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 26,
-        "in_stock": 24,
+        "listings": 25,
+        "in_stock": 14,
         "under_cap": 0,
-        "low_in_stock": 679.95
+        "low_in_stock": 799.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -216,8 +222,8 @@
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 5,
-        "in_stock": 5,
+        "listings": 4,
+        "in_stock": 3,
         "under_cap": 0,
         "low_in_stock": 1999.99
       },
@@ -225,52 +231,52 @@
         "listings": 2,
         "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 874.99
+        "low_in_stock": 699.99
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 3,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 2,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 979.0
+        "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 15,
-        "in_stock": 9,
+        "listings": 17,
+        "in_stock": 11,
         "under_cap": 0,
-        "low_in_stock": 599.99
+        "low_in_stock": 499.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 3,
-        "in_stock": 3,
+        "listings": 1,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 7,
-        "in_stock": 3,
-        "under_cap": 0,
-        "low_in_stock": 399.99
+        "listings": 13,
+        "in_stock": 9,
+        "under_cap": 6,
+        "low_in_stock": 250.0
       },
       "Master's Keep Beacon": {
-        "listings": 8,
+        "listings": 6,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Russell's Reserve 15": {
         "listings": 4,
-        "in_stock": 3,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 1399.99
+        "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 6,
+        "listings": 5,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1999.99
@@ -278,14 +284,6 @@
     }
   },
   "run_history": [
-    [
-      "12-02 17:25",
-      46,
-      47,
-      0,
-      174.7,
-      0
-    ],
     [
       "12-02 17:31",
       46,
@@ -1076,6 +1074,14 @@
       47,
       0,
       168.1,
+      0
+    ],
+    [
+      "12-03 01:45",
+      46,
+      47,
+      6,
+      179.0,
       0
     ]
   ],
@@ -1977,7 +1983,13 @@
     "https://therarewhiskeyshop.com/products/george-t-stagg-2018-release": "2026-11-29",
     "https://woodencork.com/products/george-t-stagg-kentucky-straight-bourbon-2026-release-130-9-proof-750ml": "2026-12-02",
     "https://therarewhiskeyshop.com/products/george-t-stagg-2002-first-release": "2026-12-02",
-    "https://woodencork.com/products/four-roses-small-batch-limited-edition-2026": "2026-12-02"
+    "https://woodencork.com/products/four-roses-small-batch-limited-edition-2026": "2026-12-02",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-5": "2026-12-03",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-4": "2026-12-03",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-3": "2026-12-03",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-2": "2026-12-03",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon-1": "2026-12-03",
+    "https://bittersandbottles.com/products/four-roses-2026-limited-edition-small-batch-bourbon": "2026-12-03"
   },
   "baselined": {
     "www.remedyliquor.com": [
