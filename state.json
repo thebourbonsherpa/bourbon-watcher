@@ -26,11 +26,11 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 799.99
+      "price": 649.99
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1499.99
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -54,7 +54,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -70,7 +70,7 @@
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 699.99
+      "price": 799.99
     },
     "Mugen Kuko": {
       "available": false,
@@ -97,7 +97,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 38,
+  "suggest_cursor": 6,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -122,7 +122,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 12956,
+    "barrelshoppe.com": 12957,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -148,9 +148,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-08T04:45:17+00:00",
+    "utc": "2026-12-08T04:50:21+00:00",
     "version": "5.4.2",
-    "duration_s": 167.5,
+    "duration_s": 175.5,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -174,20 +174,20 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 41,
-        "in_stock": 36,
+        "listings": 36,
+        "in_stock": 31,
         "under_cap": 0,
         "low_in_stock": 1199.99
       },
       "George T. Stagg (GTS)": {
-        "listings": 51,
-        "in_stock": 46,
+        "listings": 33,
+        "in_stock": 28,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 40,
-        "in_stock": 36,
+        "listings": 21,
+        "in_stock": 17,
         "under_cap": 0,
         "low_in_stock": 1199.99
       },
@@ -198,16 +198,16 @@
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 21,
+        "listings": 19,
         "in_stock": 15,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 33,
-        "in_stock": 24,
+        "listings": 16,
+        "in_stock": 13,
         "under_cap": 0,
-        "low_in_stock": 699.99
+        "low_in_stock": 799.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -222,16 +222,16 @@
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 3,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 2799.0
       },
       "13th Colony Double Oaked": {
-        "listings": 1,
-        "in_stock": 1,
+        "listings": 0,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 874.99
+        "low_in_stock": null
       },
       "Jack Daniel's 14 Year (Batch 1)": {
         "listings": 2,
@@ -252,8 +252,8 @@
         "low_in_stock": 499.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 2,
-        "in_stock": 2,
+        "listings": 1,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
@@ -267,31 +267,23 @@
         "listings": 6,
         "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 799.99
+        "low_in_stock": 649.99
       },
       "Russell's Reserve 15": {
-        "listings": 3,
-        "in_stock": 2,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 1499.99
+        "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 7,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "12-07 20:30",
-      46,
-      47,
-      0,
-      175.3,
-      0
-    ],
     [
       "12-07 20:35",
       46,
@@ -1082,6 +1074,14 @@
       47,
       0,
       167.5,
+      0
+    ],
+    [
+      "12-08 04:50",
+      46,
+      47,
+      0,
+      175.5,
       0
     ]
   ],
