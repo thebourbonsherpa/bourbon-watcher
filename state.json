@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-09T13:35:16+00:00",
+    "utc": "2026-12-09T13:38:15+00:00",
     "version": "5.4.2",
-    "duration_s": 167.6,
+    "duration_s": 167.7,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -1078,11 +1078,11 @@
       0
     ],
     [
-      "12-09 13:35",
+      "12-09 13:38",
       46,
       47,
       0,
-      167.6,
+      167.7,
       0
     ]
   ],
@@ -2023,7 +2023,8 @@
     "https://lovescotch.com/products/old-rip-van-winkle-10-year-2026": "2026-12-08",
     "https://lovescotch.com/products/pappy-van-winkles-family-reserve-15-year-old-kentucky-straight-bourbon-whiskey-2026": "2026-12-08",
     "https://delmesaliquor.com/products/four-roses-limited-edition-small-batch-bourbon-whiskey-2026": "2026-12-08",
-    "https://www.thebarreltap.com/products/william-larue-weller-kentucky-straight-bourbon-whiskey-2024-125-8-proof": "2026-12-08"
+    "https://www.thebarreltap.com/products/william-larue-weller-kentucky-straight-bourbon-whiskey-2024-125-8-proof": "2026-12-08",
+    "https://therarewhiskeyshop.com/products/jack-daniels-14-year-old-batch-1-700ml": "2026-12-09"
   },
   "baselined": {
     "www.remedyliquor.com": [
