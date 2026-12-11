@@ -27,7 +27,7 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 799.99
+      "price": 649.99
     },
     "Russell's Reserve 15": {
       "available": true,
@@ -55,7 +55,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -71,7 +71,7 @@
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 699.99
+      "price": 799.99
     },
     "Mugen Kuko": {
       "available": false,
@@ -98,7 +98,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 41,
+  "suggest_cursor": 9,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -123,7 +123,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 13774,
+    "barrelshoppe.com": 13775,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-11T00:55:19+00:00",
+    "utc": "2026-12-11T01:00:33+00:00",
     "version": "5.4.2",
-    "duration_s": 175.2,
+    "duration_s": 174.5,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -175,20 +175,20 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 40,
-        "in_stock": 34,
+        "listings": 37,
+        "in_stock": 31,
         "under_cap": 0,
         "low_in_stock": 1449.99
       },
       "George T. Stagg (GTS)": {
-        "listings": 46,
-        "in_stock": 40,
+        "listings": 43,
+        "in_stock": 37,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 36,
-        "in_stock": 32,
+        "listings": 30,
+        "in_stock": 26,
         "under_cap": 0,
         "low_in_stock": 1199.99
       },
@@ -199,16 +199,16 @@
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 29,
-        "in_stock": 15,
+        "listings": 23,
+        "in_stock": 17,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 28,
-        "in_stock": 20,
+        "listings": 19,
+        "in_stock": 17,
         "under_cap": 0,
-        "low_in_stock": 699.99
+        "low_in_stock": 799.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -223,7 +223,7 @@
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 3,
+        "listings": 5,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 2799.0
@@ -247,13 +247,13 @@
         "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 14,
-        "in_stock": 9,
+        "listings": 15,
+        "in_stock": 10,
         "under_cap": 0,
         "low_in_stock": 499.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 2,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
@@ -265,34 +265,26 @@
         "low_in_stock": 250.0
       },
       "Master's Keep Beacon": {
-        "listings": 6,
-        "in_stock": 2,
+        "listings": 4,
+        "in_stock": 3,
         "under_cap": 0,
-        "low_in_stock": 799.99
+        "low_in_stock": 649.99
       },
       "Russell's Reserve 15": {
-        "listings": 3,
+        "listings": 2,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 7,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "12-10 16:40",
-      46,
-      47,
-      0,
-      175.0,
-      0
-    ],
     [
       "12-10 16:45",
       46,
@@ -1083,6 +1075,14 @@
       47,
       0,
       175.2,
+      0
+    ],
+    [
+      "12-11 01:00",
+      46,
+      47,
+      0,
+      174.5,
       0
     ]
   ],
