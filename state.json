@@ -26,11 +26,11 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 649.99
+      "price": 999.99
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1184.0
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -38,15 +38,15 @@
     },
     "William Larue Weller (WLW)": {
       "available": true,
-      "price": 1249.99
+      "price": 1199.99
     },
     "King of Kentucky (single barrel)": {
       "available": true,
-      "price": 1999.99
+      "price": 1449.99
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 849.99
+      "price": 799.99
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -54,7 +54,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1779.0
+      "price": 1799.99
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -62,27 +62,27 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2469.0
+      "price": 2799.0
     },
     "13th Colony Double Oaked": {
-      "available": true,
-      "price": 725.0
+      "available": false,
+      "price": null
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 999.99
+      "price": 525.0
     },
     "Mugen Kuko": {
       "available": false,
       "price": null
     },
     "Jack Daniel's 14 Year (Batch 1)": {
-      "available": false,
-      "price": null
+      "available": true,
+      "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 999.95
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
@@ -97,250 +97,66 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 28,
+  "suggest_cursor": 43,
   "shop_misses": {
-    "www.remedyliquor.com": 7,
-    "bourbonoutfitter.com": 6,
-    "sharedpour.com": 7,
-    "estatesliquor.com": 7,
-    "www.buymyliquor.com": 6,
-    "qualityliquorstore.com": 7,
-    "sipwhiskey.com": 7,
-    "dramfellows.com": 6,
-    "delmesaliquor.com": 7,
-    "chipsliquor.com": 7,
-    "woodencork.com": 7,
-    "dewinespot.co": 7,
-    "elcerritoliquor.com": 7,
-    "www.thebarreltap.com": 7,
-    "blackbookspirits.com": 7,
-    "canawineco.com": 7,
-    "wheatleywineandspirits.com": 7,
-    "thebourbonconcierge.com": 7,
-    "jazzyswine.com": 7,
-    "hiproof.com": 7,
-    "mensjournalspirits.com": 7,
-    "primebarrel.com": 7,
-    "whiskeycaviar.com": 7,
-    "barrelshoppe.com": 14099,
-    "seelbachs.com": 7,
-    "therarewhiskeyshop.com": 7,
-    "blackwellswines.com": 7,
-    "bottleshopandtastingroom.com": 7,
-    "beveragewarehousemi.com": 6,
-    "nestorliquor.com": 7,
-    "3brothersliquor.com": 7,
-    "primetimeliquor.com": 7,
-    "missiontrailswineandspirits.com": 7,
-    "atozbev.com": 7,
-    "lovescotch.com": 7,
-    "www.kegnbottle.com": 7,
-    "www.missionliquor.com": 7,
-    "cellar.com": 7,
-    "sbspirit.com": 7,
-    "bondedbottleshop.com": 7,
-    "luekensliquors.com": 7,
-    "kybourbondirect.com": 7,
-    "theliquorbarn.com": 6,
-    "pbexpressliquor.com": 6,
-    "bittersandbottles.com": 6,
-    "theliquorbros.com": 7,
-    "mugenspirit.com": 7
+    "www.remedyliquor.com": 0,
+    "bourbonoutfitter.com": 0,
+    "sharedpour.com": 0,
+    "estatesliquor.com": 0,
+    "www.buymyliquor.com": 0,
+    "qualityliquorstore.com": 0,
+    "sipwhiskey.com": 0,
+    "dramfellows.com": 0,
+    "delmesaliquor.com": 0,
+    "chipsliquor.com": 0,
+    "woodencork.com": 0,
+    "dewinespot.co": 0,
+    "elcerritoliquor.com": 0,
+    "www.thebarreltap.com": 0,
+    "blackbookspirits.com": 0,
+    "canawineco.com": 0,
+    "wheatleywineandspirits.com": 0,
+    "thebourbonconcierge.com": 0,
+    "jazzyswine.com": 0,
+    "hiproof.com": 0,
+    "mensjournalspirits.com": 0,
+    "primebarrel.com": 0,
+    "whiskeycaviar.com": 0,
+    "barrelshoppe.com": 14100,
+    "seelbachs.com": 0,
+    "therarewhiskeyshop.com": 0,
+    "blackwellswines.com": 0,
+    "bottleshopandtastingroom.com": 0,
+    "beveragewarehousemi.com": 0,
+    "nestorliquor.com": 0,
+    "3brothersliquor.com": 0,
+    "primetimeliquor.com": 0,
+    "missiontrailswineandspirits.com": 0,
+    "atozbev.com": 0,
+    "lovescotch.com": 0,
+    "www.kegnbottle.com": 0,
+    "www.missionliquor.com": 0,
+    "cellar.com": 0,
+    "sbspirit.com": 0,
+    "bondedbottleshop.com": 0,
+    "luekensliquors.com": 0,
+    "kybourbondirect.com": 0,
+    "theliquorbarn.com": 0,
+    "pbexpressliquor.com": 0,
+    "bittersandbottles.com": 0,
+    "theliquorbros.com": 0,
+    "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-12T04:05:18+00:00",
+    "utc": "2026-12-12T04:10:18+00:00",
     "version": "5.4.2",
-    "duration_s": 235.6,
+    "duration_s": 231.6,
     "shops_total": 47,
-    "shops_reached": 0,
-    "feeds_visible": 0,
+    "shops_reached": 46,
+    "feeds_visible": 38,
     "unreachable": [
       [
-        "Bourbon Outfitter",
-        "HTTP 403"
-      ],
-      [
-        "Main Street Liquor / BuyMyLiquor",
-        "HTTP 403"
-      ],
-      [
-        "DramFellows",
-        "HTTP 403"
-      ],
-      [
-        "Beverage Warehouse MI",
-        "HTTP 403"
-      ],
-      [
-        "The Liquor Barn",
-        "HTTP 403"
-      ],
-      [
-        "PB Express Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Bitters & Bottles",
-        "HTTP 403"
-      ],
-      [
-        "Mugen Spirit (brand DTC)",
-        "HTTP 403"
-      ],
-      [
-        "Wooden Cork",
-        "HTTP 403"
-      ],
-      [
-        "The Bourbon Concierge",
-        "HTTP 403"
-      ],
-      [
-        "Mission Trails Wine & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Blackwell's Wines & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Cana Wine",
-        "HTTP 403"
-      ],
-      [
-        "Chips Liquor",
-        "HTTP 403"
-      ],
-      [
-        "De Wine Spot",
-        "HTTP 403"
-      ],
-      [
-        "Keg N Bottle",
-        "HTTP 403"
-      ],
-      [
-        "The Barrel Tap",
-        "HTTP 403"
-      ],
-      [
-        "Wheatley Wine & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Del Mesa Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Remedy Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Blackbook Spirits",
-        "HTTP 403"
-      ],
-      [
         "Barrel Shoppe",
-        "HTTP 403"
-      ],
-      [
-        "Prime Time Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Bottle Shop & Tasting Room",
-        "HTTP 403"
-      ],
-      [
-        "Seelbach's",
-        "run budget"
-      ],
-      [
-        "AtoZBev",
-        "run budget"
-      ],
-      [
-        "Whiskey Caviar",
-        "run budget"
-      ],
-      [
-        "Quality Liquor Store",
-        "run budget"
-      ],
-      [
-        "Jazzy's Wine",
-        "run budget"
-      ],
-      [
-        "Hi Proof",
-        "run budget"
-      ],
-      [
-        "3 Brothers Liquor",
-        "run budget"
-      ],
-      [
-        "The Rare Whiskey Shop",
-        "run budget"
-      ],
-      [
-        "Sip Whiskey",
-        "run budget"
-      ],
-      [
-        "Bonded Bottle Shop",
-        "run budget"
-      ],
-      [
-        "Cellar.com (Schneider's of Capitol Hill)",
-        "run budget"
-      ],
-      [
-        "LoveScotch",
-        "run budget"
-      ],
-      [
-        "KY Bourbon Direct",
-        "run budget"
-      ],
-      [
-        "SharedPour",
-        "run budget"
-      ],
-      [
-        "Mission Wine & Spirits",
-        "run budget"
-      ],
-      [
-        "Lueken's Liquors",
-        "run budget"
-      ],
-      [
-        "The Liquor Bros",
-        "run budget"
-      ],
-      [
-        "Men's Journal Spirits",
-        "run budget"
-      ],
-      [
-        "Nestor Liquor",
-        "run budget"
-      ],
-      [
-        "Prime Barrel",
-        "run budget"
-      ],
-      [
-        "SB Wine & Spirit",
-        "run budget"
-      ],
-      [
-        "Estates Liquor",
-        "run budget"
-      ],
-      [
-        "El Cerrito Liquor",
         "run budget"
       ]
     ],
@@ -353,129 +169,121 @@
     "early_warnings_sent": 0,
     "throttle_hits": 0,
     "pacer_peak_s": 0.4,
-    "dark_before_retry": 47,
-    "recovered_on_retry": 0,
+    "dark_before_retry": 18,
+    "recovered_on_retry": 17,
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 30,
+        "in_stock": 25,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1449.99
       },
       "George T. Stagg (GTS)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 35,
+        "in_stock": 30,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 799.99
       },
       "William Larue Weller (WLW)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 28,
+        "in_stock": 24,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1199.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 9,
+        "in_stock": 7,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 18,
+        "in_stock": 13,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1799.99
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 13,
+        "in_stock": 13,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 525.0
       },
       "Mugen Nobunaga": {
-        "listings": 0,
+        "listings": 3,
         "in_stock": 0,
         "under_cap": 0,
         "low_in_stock": null
       },
       "Mugen Kuko": {
-        "listings": 0,
+        "listings": 3,
         "in_stock": 0,
         "under_cap": 0,
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 2799.0
       },
       "13th Colony Double Oaked": {
-        "listings": 0,
+        "listings": 1,
         "in_stock": 0,
         "under_cap": 0,
         "low_in_stock": null
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 0,
+        "listings": 1,
         "in_stock": 0,
         "under_cap": 0,
         "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 11,
+        "in_stock": 6,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 599.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 799.99
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 0,
-        "in_stock": 0,
-        "under_cap": 0,
-        "low_in_stock": null
+        "listings": 15,
+        "in_stock": 11,
+        "under_cap": 6,
+        "low_in_stock": 250.0
       },
       "Master's Keep Beacon": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 999.99
       },
       "Russell's Reserve 15": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 8,
+        "in_stock": 3,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1249.0
       }
     }
   },
   "run_history": [
-    [
-      "12-11 19:45",
-      46,
-      47,
-      0,
-      175.1,
-      0
-    ],
     [
       "12-11 19:50",
       46,
@@ -1266,6 +1074,14 @@
       47,
       0,
       235.6,
+      0
+    ],
+    [
+      "12-12 04:10",
+      46,
+      47,
+      0,
+      231.6,
       0
     ]
   ],
