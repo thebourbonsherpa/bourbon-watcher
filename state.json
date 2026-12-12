@@ -97,60 +97,60 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 40,
+  "suggest_cursor": 8,
   "shop_misses": {
-    "www.remedyliquor.com": 13,
-    "bourbonoutfitter.com": 13,
-    "sharedpour.com": 13,
-    "estatesliquor.com": 13,
-    "www.buymyliquor.com": 13,
-    "qualityliquorstore.com": 13,
-    "sipwhiskey.com": 13,
-    "dramfellows.com": 13,
-    "delmesaliquor.com": 13,
-    "chipsliquor.com": 13,
-    "woodencork.com": 13,
-    "dewinespot.co": 13,
-    "elcerritoliquor.com": 13,
-    "www.thebarreltap.com": 13,
-    "blackbookspirits.com": 13,
-    "canawineco.com": 13,
-    "wheatleywineandspirits.com": 13,
-    "thebourbonconcierge.com": 13,
-    "jazzyswine.com": 13,
-    "hiproof.com": 13,
-    "mensjournalspirits.com": 13,
-    "primebarrel.com": 13,
-    "whiskeycaviar.com": 14,
-    "barrelshoppe.com": 14128,
-    "seelbachs.com": 13,
-    "therarewhiskeyshop.com": 13,
-    "blackwellswines.com": 13,
-    "bottleshopandtastingroom.com": 13,
-    "beveragewarehousemi.com": 13,
-    "nestorliquor.com": 13,
-    "3brothersliquor.com": 13,
-    "primetimeliquor.com": 13,
-    "missiontrailswineandspirits.com": 13,
-    "atozbev.com": 13,
-    "lovescotch.com": 13,
-    "www.kegnbottle.com": 13,
-    "www.missionliquor.com": 13,
-    "cellar.com": 13,
-    "sbspirit.com": 13,
-    "bondedbottleshop.com": 13,
-    "luekensliquors.com": 13,
-    "kybourbondirect.com": 13,
-    "theliquorbarn.com": 13,
-    "pbexpressliquor.com": 13,
-    "bittersandbottles.com": 13,
-    "theliquorbros.com": 13,
-    "mugenspirit.com": 13
+    "www.remedyliquor.com": 14,
+    "bourbonoutfitter.com": 14,
+    "sharedpour.com": 14,
+    "estatesliquor.com": 14,
+    "www.buymyliquor.com": 14,
+    "qualityliquorstore.com": 14,
+    "sipwhiskey.com": 14,
+    "dramfellows.com": 14,
+    "delmesaliquor.com": 14,
+    "chipsliquor.com": 14,
+    "woodencork.com": 14,
+    "dewinespot.co": 14,
+    "elcerritoliquor.com": 14,
+    "www.thebarreltap.com": 14,
+    "blackbookspirits.com": 14,
+    "canawineco.com": 14,
+    "wheatleywineandspirits.com": 14,
+    "thebourbonconcierge.com": 14,
+    "jazzyswine.com": 14,
+    "hiproof.com": 14,
+    "mensjournalspirits.com": 14,
+    "primebarrel.com": 14,
+    "whiskeycaviar.com": 15,
+    "barrelshoppe.com": 14129,
+    "seelbachs.com": 14,
+    "therarewhiskeyshop.com": 14,
+    "blackwellswines.com": 14,
+    "bottleshopandtastingroom.com": 14,
+    "beveragewarehousemi.com": 14,
+    "nestorliquor.com": 14,
+    "3brothersliquor.com": 14,
+    "primetimeliquor.com": 14,
+    "missiontrailswineandspirits.com": 14,
+    "atozbev.com": 14,
+    "lovescotch.com": 14,
+    "www.kegnbottle.com": 14,
+    "www.missionliquor.com": 14,
+    "cellar.com": 14,
+    "sbspirit.com": 14,
+    "bondedbottleshop.com": 14,
+    "luekensliquors.com": 14,
+    "kybourbondirect.com": 14,
+    "theliquorbarn.com": 14,
+    "pbexpressliquor.com": 14,
+    "bittersandbottles.com": 14,
+    "theliquorbros.com": 14,
+    "mugenspirit.com": 14
   },
   "last_run": {
-    "utc": "2026-12-12T06:30:28+00:00",
+    "utc": "2026-12-12T06:35:25+00:00",
     "version": "5.4.2",
-    "duration_s": 235.4,
+    "duration_s": 235.6,
     "shops_total": 47,
     "shops_reached": 0,
     "feeds_visible": 0,
@@ -188,43 +188,11 @@
         "HTTP 403"
       ],
       [
+        "The Rare Whiskey Shop",
+        "HTTP 403"
+      ],
+      [
         "Mission Wine & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "El Cerrito Liquor",
-        "HTTP 403"
-      ],
-      [
-        "De Wine Spot",
-        "HTTP 403"
-      ],
-      [
-        "Del Mesa Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Remedy Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Seelbach's",
-        "HTTP 403"
-      ],
-      [
-        "Blackwell's Wines & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Blackbook Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Jazzy's Wine",
-        "HTTP 403"
-      ],
-      [
-        "KY Bourbon Direct",
         "HTTP 403"
       ],
       [
@@ -232,11 +200,15 @@
         "HTTP 403"
       ],
       [
+        "SharedPour",
+        "HTTP 403"
+      ],
+      [
         "Prime Time Liquor",
         "HTTP 403"
       ],
       [
-        "Estates Liquor",
+        "Seelbach's",
         "HTTP 403"
       ],
       [
@@ -244,7 +216,23 @@
         "HTTP 403"
       ],
       [
-        "Wooden Cork",
+        "Bonded Bottle Shop",
+        "HTTP 403"
+      ],
+      [
+        "Cana Wine",
+        "HTTP 403"
+      ],
+      [
+        "Hi Proof",
+        "HTTP 403"
+      ],
+      [
+        "KY Bourbon Direct",
+        "HTTP 403"
+      ],
+      [
+        "Chips Liquor",
         "HTTP 403"
       ],
       [
@@ -252,87 +240,19 @@
         "HTTP 403"
       ],
       [
-        "Men's Journal Spirits",
-        "run budget"
-      ],
-      [
-        "Barrel Shoppe",
-        "run budget"
-      ],
-      [
-        "Bonded Bottle Shop",
-        "run budget"
-      ],
-      [
-        "SharedPour",
-        "run budget"
-      ],
-      [
-        "Lueken's Liquors",
-        "run budget"
-      ],
-      [
-        "SB Wine & Spirit",
-        "run budget"
-      ],
-      [
-        "Wheatley Wine & Spirits",
-        "run budget"
-      ],
-      [
-        "Whiskey Caviar",
-        "run budget"
-      ],
-      [
-        "AtoZBev",
-        "run budget"
-      ],
-      [
-        "The Bourbon Concierge",
-        "run budget"
-      ],
-      [
-        "Sip Whiskey",
-        "run budget"
-      ],
-      [
-        "3 Brothers Liquor",
-        "run budget"
-      ],
-      [
-        "Prime Barrel",
-        "run budget"
-      ],
-      [
-        "Hi Proof",
-        "run budget"
-      ],
-      [
-        "The Liquor Bros",
-        "run budget"
-      ],
-      [
-        "Keg N Bottle",
-        "run budget"
-      ],
-      [
-        "Chips Liquor",
-        "run budget"
-      ],
-      [
-        "Nestor Liquor",
-        "run budget"
+        "De Wine Spot",
+        "HTTP 403"
       ],
       [
         "The Barrel Tap",
-        "run budget"
+        "HTTP 403"
       ],
       [
-        "The Rare Whiskey Shop",
-        "run budget"
+        "Jazzy's Wine",
+        "HTTP 403"
       ],
       [
-        "Cana Wine",
+        "Keg N Bottle",
         "run budget"
       ],
       [
@@ -340,7 +260,87 @@
         "run budget"
       ],
       [
+        "Del Mesa Liquor",
+        "run budget"
+      ],
+      [
         "Bottle Shop & Tasting Room",
+        "run budget"
+      ],
+      [
+        "The Bourbon Concierge",
+        "run budget"
+      ],
+      [
+        "Prime Barrel",
+        "run budget"
+      ],
+      [
+        "AtoZBev",
+        "run budget"
+      ],
+      [
+        "Barrel Shoppe",
+        "run budget"
+      ],
+      [
+        "Sip Whiskey",
+        "run budget"
+      ],
+      [
+        "Nestor Liquor",
+        "run budget"
+      ],
+      [
+        "Estates Liquor",
+        "run budget"
+      ],
+      [
+        "The Liquor Bros",
+        "run budget"
+      ],
+      [
+        "Blackwell's Wines & Spirits",
+        "run budget"
+      ],
+      [
+        "Lueken's Liquors",
+        "run budget"
+      ],
+      [
+        "Men's Journal Spirits",
+        "run budget"
+      ],
+      [
+        "SB Wine & Spirit",
+        "run budget"
+      ],
+      [
+        "Blackbook Spirits",
+        "run budget"
+      ],
+      [
+        "Whiskey Caviar",
+        "run budget"
+      ],
+      [
+        "Wheatley Wine & Spirits",
+        "run budget"
+      ],
+      [
+        "Wooden Cork",
+        "run budget"
+      ],
+      [
+        "Remedy Liquor",
+        "run budget"
+      ],
+      [
+        "3 Brothers Liquor",
+        "run budget"
+      ],
+      [
+        "El Cerrito Liquor",
         "run budget"
       ]
     ],
@@ -468,14 +468,6 @@
     }
   },
   "run_history": [
-    [
-      "12-11 22:15",
-      0,
-      47,
-      0,
-      235.5,
-      0
-    ],
     [
       "12-11 22:20",
       0,
@@ -1266,6 +1258,14 @@
       47,
       0,
       235.4,
+      0
+    ],
+    [
+      "12-12 06:35",
+      0,
+      47,
+      0,
+      235.6,
       0
     ]
   ],
