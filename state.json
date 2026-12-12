@@ -26,15 +26,15 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 799.99
+      "price": 849.99
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1399.99
+      "price": 1299.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
-      "price": 1999.99
+      "price": 1699.99
     },
     "William Larue Weller (WLW)": {
       "available": true,
@@ -62,11 +62,11 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2499.99
+      "price": 2899.99
     },
     "13th Colony Double Oaked": {
       "available": true,
-      "price": 874.99
+      "price": 899.99
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
@@ -86,73 +86,73 @@
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
-      "price": 599.99
+      "price": 769.99
     },
     "Four Roses Limited Edition 2026": {
       "available": true,
-      "price": 250.0
+      "price": 349.99
     },
     "Evan Williams 23 Year (2026)": {
       "available": true,
       "price": 799.99
     }
   },
-  "suggest_cursor": 2,
+  "suggest_cursor": 17,
   "shop_misses": {
-    "www.remedyliquor.com": 4,
-    "bourbonoutfitter.com": 4,
-    "sharedpour.com": 4,
-    "estatesliquor.com": 4,
-    "www.buymyliquor.com": 4,
-    "qualityliquorstore.com": 4,
-    "sipwhiskey.com": 4,
-    "dramfellows.com": 4,
-    "delmesaliquor.com": 4,
-    "chipsliquor.com": 4,
-    "woodencork.com": 4,
-    "dewinespot.co": 4,
-    "elcerritoliquor.com": 4,
-    "www.thebarreltap.com": 4,
-    "blackbookspirits.com": 4,
-    "canawineco.com": 4,
-    "wheatleywineandspirits.com": 4,
-    "thebourbonconcierge.com": 4,
-    "jazzyswine.com": 4,
-    "hiproof.com": 4,
-    "mensjournalspirits.com": 4,
-    "primebarrel.com": 4,
-    "whiskeycaviar.com": 4,
-    "barrelshoppe.com": 14232,
-    "seelbachs.com": 4,
-    "therarewhiskeyshop.com": 4,
-    "blackwellswines.com": 4,
-    "bottleshopandtastingroom.com": 4,
-    "beveragewarehousemi.com": 4,
-    "nestorliquor.com": 4,
-    "3brothersliquor.com": 4,
-    "primetimeliquor.com": 4,
-    "missiontrailswineandspirits.com": 4,
-    "atozbev.com": 4,
-    "lovescotch.com": 4,
-    "www.kegnbottle.com": 4,
-    "www.missionliquor.com": 4,
-    "cellar.com": 4,
-    "sbspirit.com": 4,
-    "bondedbottleshop.com": 4,
-    "luekensliquors.com": 4,
-    "kybourbondirect.com": 4,
-    "theliquorbarn.com": 4,
-    "pbexpressliquor.com": 4,
-    "bittersandbottles.com": 4,
-    "theliquorbros.com": 4,
-    "mugenspirit.com": 4
+    "www.remedyliquor.com": 5,
+    "bourbonoutfitter.com": 5,
+    "sharedpour.com": 5,
+    "estatesliquor.com": 5,
+    "www.buymyliquor.com": 5,
+    "qualityliquorstore.com": 5,
+    "sipwhiskey.com": 0,
+    "dramfellows.com": 5,
+    "delmesaliquor.com": 5,
+    "chipsliquor.com": 5,
+    "woodencork.com": 5,
+    "dewinespot.co": 5,
+    "elcerritoliquor.com": 5,
+    "www.thebarreltap.com": 5,
+    "blackbookspirits.com": 0,
+    "canawineco.com": 0,
+    "wheatleywineandspirits.com": 5,
+    "thebourbonconcierge.com": 5,
+    "jazzyswine.com": 5,
+    "hiproof.com": 5,
+    "mensjournalspirits.com": 5,
+    "primebarrel.com": 5,
+    "whiskeycaviar.com": 5,
+    "barrelshoppe.com": 14233,
+    "seelbachs.com": 5,
+    "therarewhiskeyshop.com": 5,
+    "blackwellswines.com": 5,
+    "bottleshopandtastingroom.com": 0,
+    "beveragewarehousemi.com": 5,
+    "nestorliquor.com": 5,
+    "3brothersliquor.com": 0,
+    "primetimeliquor.com": 5,
+    "missiontrailswineandspirits.com": 5,
+    "atozbev.com": 5,
+    "lovescotch.com": 5,
+    "www.kegnbottle.com": 5,
+    "www.missionliquor.com": 5,
+    "cellar.com": 0,
+    "sbspirit.com": 0,
+    "bondedbottleshop.com": 5,
+    "luekensliquors.com": 0,
+    "kybourbondirect.com": 5,
+    "theliquorbarn.com": 5,
+    "pbexpressliquor.com": 5,
+    "bittersandbottles.com": 5,
+    "theliquorbros.com": 5,
+    "mugenspirit.com": 5
   },
   "last_run": {
-    "utc": "2026-12-12T15:10:17+00:00",
+    "utc": "2026-12-12T15:15:17+00:00",
     "version": "5.4.2",
-    "duration_s": 235.6,
+    "duration_s": 235.4,
     "shops_total": 47,
-    "shops_reached": 0,
+    "shops_reached": 8,
     "feeds_visible": 0,
     "unreachable": [
       [
@@ -188,19 +188,15 @@
         "HTTP 403"
       ],
       [
-        "The Rare Whiskey Shop",
-        "HTTP 403"
-      ],
-      [
-        "Prime Time Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Jazzy's Wine",
-        "HTTP 403"
-      ],
-      [
         "LoveScotch",
+        "HTTP 403"
+      ],
+      [
+        "Hi Proof",
+        "HTTP 403"
+      ],
+      [
+        "Mission Wine & Spirits",
         "HTTP 403"
       ],
       [
@@ -208,23 +204,15 @@
         "HTTP 403"
       ],
       [
-        "The Barrel Tap",
-        "HTTP 403"
-      ],
-      [
         "Barrel Shoppe",
         "HTTP 403"
       ],
       [
-        "Nestor Liquor",
+        "Blackwell's Wines & Spirits",
         "HTTP 403"
       ],
       [
-        "KY Bourbon Direct",
-        "HTTP 403"
-      ],
-      [
-        "El Cerrito Liquor",
+        "Bonded Bottle Shop",
         "HTTP 403"
       ],
       [
@@ -232,31 +220,7 @@
         "HTTP 403"
       ],
       [
-        "Sip Whiskey",
-        "HTTP 403"
-      ],
-      [
-        "Wheatley Wine & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Cellar.com (Schneider's of Capitol Hill)",
-        "HTTP 403"
-      ],
-      [
-        "Whiskey Caviar",
-        "HTTP 403"
-      ],
-      [
-        "Remedy Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Hi Proof",
-        "run budget"
-      ],
-      [
-        "Lueken's Liquors",
+        "Jazzy's Wine",
         "run budget"
       ],
       [
@@ -264,35 +228,23 @@
         "run budget"
       ],
       [
-        "3 Brothers Liquor",
-        "run budget"
-      ],
-      [
-        "SharedPour",
-        "run budget"
-      ],
-      [
-        "Blackbook Spirits",
-        "run budget"
-      ],
-      [
-        "Prime Barrel",
-        "run budget"
-      ],
-      [
-        "Keg N Bottle",
-        "run budget"
-      ],
-      [
-        "Men's Journal Spirits",
-        "run budget"
-      ],
-      [
         "The Liquor Bros",
         "run budget"
       ],
       [
-        "Bottle Shop & Tasting Room",
+        "Remedy Liquor",
+        "run budget"
+      ],
+      [
+        "Wheatley Wine & Spirits",
+        "run budget"
+      ],
+      [
+        "Nestor Liquor",
+        "run budget"
+      ],
+      [
+        "El Cerrito Liquor",
         "run budget"
       ],
       [
@@ -300,23 +252,7 @@
         "run budget"
       ],
       [
-        "Blackwell's Wines & Spirits",
-        "run budget"
-      ],
-      [
-        "Del Mesa Liquor",
-        "run budget"
-      ],
-      [
-        "Mission Trails Wine & Spirits",
-        "run budget"
-      ],
-      [
-        "SB Wine & Spirit",
-        "run budget"
-      ],
-      [
-        "Bonded Bottle Shop",
+        "The Rare Whiskey Shop",
         "run budget"
       ],
       [
@@ -324,15 +260,23 @@
         "run budget"
       ],
       [
-        "Cana Wine",
+        "KY Bourbon Direct",
         "run budget"
       ],
       [
-        "Estates Liquor",
+        "Keg N Bottle",
         "run budget"
       ],
       [
-        "Mission Wine & Spirits",
+        "AtoZBev",
+        "run budget"
+      ],
+      [
+        "Mission Trails Wine & Spirits",
+        "run budget"
+      ],
+      [
+        "Del Mesa Liquor",
         "run budget"
       ],
       [
@@ -340,7 +284,31 @@
         "run budget"
       ],
       [
-        "AtoZBev",
+        "The Barrel Tap",
+        "run budget"
+      ],
+      [
+        "Prime Barrel",
+        "run budget"
+      ],
+      [
+        "SharedPour",
+        "run budget"
+      ],
+      [
+        "Prime Time Liquor",
+        "run budget"
+      ],
+      [
+        "Estates Liquor",
+        "run budget"
+      ],
+      [
+        "Whiskey Caviar",
+        "run budget"
+      ],
+      [
+        "Men's Journal Spirits",
         "run budget"
       ]
     ],
@@ -353,7 +321,7 @@
     "early_warnings_sent": 0,
     "throttle_hits": 0,
     "pacer_peak_s": 0.4,
-    "dark_before_retry": 47,
+    "dark_before_retry": 39,
     "recovered_on_retry": 0,
     "telegram_failures": 0,
     "bottles": {
@@ -406,22 +374,22 @@
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 2899.99
       },
       "13th Colony Double Oaked": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 1,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 899.99
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 1,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
         "listings": 0,
@@ -430,52 +398,44 @@
         "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 769.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 3,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 799.99
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 349.99
       },
       "Master's Keep Beacon": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 849.99
       },
       "Russell's Reserve 15": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1299.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 0,
-        "in_stock": 0,
+        "listings": 3,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": null
+        "low_in_stock": 1699.99
       }
     }
   },
   "run_history": [
-    [
-      "12-12 06:55",
-      0,
-      47,
-      0,
-      235.4,
-      0
-    ],
     [
       "12-12 07:00",
       32,
@@ -1266,6 +1226,14 @@
       47,
       0,
       235.6,
+      0
+    ],
+    [
+      "12-12 15:15",
+      8,
+      47,
+      0,
+      235.4,
       0
     ]
   ],
