@@ -26,7 +26,7 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 999.99
+      "price": 649.99
     },
     "Russell's Reserve 15": {
       "available": true,
@@ -38,7 +38,7 @@
     },
     "William Larue Weller (WLW)": {
       "available": true,
-      "price": 1249.99
+      "price": 1199.99
     },
     "King of Kentucky (single barrel)": {
       "available": true,
@@ -46,15 +46,15 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 849.99
+      "price": 789.95
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
-      "price": 799.0
+      "price": 500.99
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -62,11 +62,11 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2469.0
+      "price": 2799.0
     },
     "13th Colony Double Oaked": {
-      "available": true,
-      "price": 725.0
+      "available": false,
+      "price": null
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
@@ -81,8 +81,8 @@
       "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 979.0
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
@@ -97,7 +97,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 39,
+  "suggest_cursor": 7,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -107,22 +107,22 @@
     "qualityliquorstore.com": 0,
     "sipwhiskey.com": 0,
     "dramfellows.com": 0,
-    "delmesaliquor.com": 11,
-    "chipsliquor.com": 12,
+    "delmesaliquor.com": 0,
+    "chipsliquor.com": 0,
     "woodencork.com": 0,
     "dewinespot.co": 0,
-    "elcerritoliquor.com": 11,
-    "www.thebarreltap.com": 11,
+    "elcerritoliquor.com": 0,
+    "www.thebarreltap.com": 0,
     "blackbookspirits.com": 0,
     "canawineco.com": 0,
-    "wheatleywineandspirits.com": 12,
+    "wheatleywineandspirits.com": 0,
     "thebourbonconcierge.com": 0,
     "jazzyswine.com": 0,
     "hiproof.com": 0,
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 14200,
+    "barrelshoppe.com": 14201,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -130,70 +130,34 @@
     "beveragewarehousemi.com": 0,
     "nestorliquor.com": 0,
     "3brothersliquor.com": 0,
-    "primetimeliquor.com": 12,
+    "primetimeliquor.com": 0,
     "missiontrailswineandspirits.com": 0,
     "atozbev.com": 0,
     "lovescotch.com": 0,
     "www.kegnbottle.com": 0,
     "www.missionliquor.com": 0,
     "cellar.com": 0,
-    "sbspirit.com": 12,
+    "sbspirit.com": 0,
     "bondedbottleshop.com": 0,
-    "luekensliquors.com": 11,
+    "luekensliquors.com": 0,
     "kybourbondirect.com": 0,
     "theliquorbarn.com": 0,
     "pbexpressliquor.com": 0,
     "bittersandbottles.com": 0,
-    "theliquorbros.com": 11,
+    "theliquorbros.com": 0,
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-12T12:30:20+00:00",
+    "utc": "2026-12-12T12:35:14+00:00",
     "version": "5.4.2",
-    "duration_s": 235.6,
+    "duration_s": 174.7,
     "shops_total": 47,
-    "shops_reached": 37,
-    "feeds_visible": 29,
+    "shops_reached": 46,
+    "feeds_visible": 46,
     "unreachable": [
       [
         "Barrel Shoppe",
-        "run budget"
-      ],
-      [
-        "El Cerrito Liquor",
-        "run budget"
-      ],
-      [
-        "Lueken's Liquors",
-        "run budget"
-      ],
-      [
-        "Wheatley Wine & Spirits",
-        "run budget"
-      ],
-      [
-        "Del Mesa Liquor",
-        "run budget"
-      ],
-      [
-        "The Barrel Tap",
-        "run budget"
-      ],
-      [
-        "Prime Time Liquor",
-        "run budget"
-      ],
-      [
-        "Chips Liquor",
-        "run budget"
-      ],
-      [
-        "SB Wine & Spirit",
-        "run budget"
-      ],
-      [
-        "The Liquor Bros",
-        "run budget"
+        "HTTP 404"
       ]
     ],
     "dark_1_day_plus": [
@@ -205,43 +169,43 @@
     "early_warnings_sent": 0,
     "throttle_hits": 0,
     "pacer_peak_s": 0.4,
-    "dark_before_retry": 32,
-    "recovered_on_retry": 22,
+    "dark_before_retry": 1,
+    "recovered_on_retry": 0,
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 19,
-        "in_stock": 16,
+        "listings": 36,
+        "in_stock": 30,
         "under_cap": 0,
         "low_in_stock": 1449.99
       },
       "George T. Stagg (GTS)": {
-        "listings": 19,
-        "in_stock": 15,
+        "listings": 39,
+        "in_stock": 33,
         "under_cap": 0,
-        "low_in_stock": 849.99
+        "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 14,
-        "in_stock": 12,
+        "listings": 26,
+        "in_stock": 22,
         "under_cap": 0,
-        "low_in_stock": 1249.99
+        "low_in_stock": 1199.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 5,
-        "in_stock": 4,
-        "under_cap": 0,
-        "low_in_stock": 799.0
-      },
-      "Pappy Van Winkle 15": {
-        "listings": 12,
+        "listings": 9,
         "in_stock": 7,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 500.99
+      },
+      "Pappy Van Winkle 15": {
+        "listings": 21,
+        "in_stock": 15,
+        "under_cap": 0,
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 8,
-        "in_stock": 8,
+        "listings": 18,
+        "in_stock": 17,
         "under_cap": 0,
         "low_in_stock": 525.0
       },
@@ -258,13 +222,13 @@
         "low_in_stock": null
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 5,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 2469.0
+        "low_in_stock": 2799.0
       },
       "13th Colony Double Oaked": {
-        "listings": 0,
+        "listings": 1,
         "in_stock": 0,
         "under_cap": 0,
         "low_in_stock": null
@@ -276,58 +240,50 @@
         "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 1,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 979.0
+        "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 8,
-        "in_stock": 5,
+        "listings": 14,
+        "in_stock": 8,
         "under_cap": 0,
         "low_in_stock": 599.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 1,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 14,
-        "in_stock": 12,
+        "listings": 19,
+        "in_stock": 13,
         "under_cap": 6,
         "low_in_stock": 250.0
       },
       "Master's Keep Beacon": {
         "listings": 3,
-        "in_stock": 1,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 999.99
+        "low_in_stock": 649.99
       },
       "Russell's Reserve 15": {
-        "listings": 3,
+        "listings": 1,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 2,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "12-12 04:15",
-      46,
-      47,
-      0,
-      174.7,
-      0
-    ],
     [
       "12-12 04:20",
       46,
@@ -1118,6 +1074,14 @@
       47,
       0,
       235.6,
+      0
+    ],
+    [
+      "12-12 12:35",
+      46,
+      47,
+      0,
+      174.7,
       0
     ]
   ],
