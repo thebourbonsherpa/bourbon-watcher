@@ -97,60 +97,60 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 18,
+  "suggest_cursor": 33,
   "shop_misses": {
-    "www.remedyliquor.com": 6,
-    "bourbonoutfitter.com": 6,
-    "sharedpour.com": 6,
-    "estatesliquor.com": 6,
-    "www.buymyliquor.com": 6,
-    "qualityliquorstore.com": 6,
-    "sipwhiskey.com": 6,
-    "dramfellows.com": 6,
-    "delmesaliquor.com": 6,
-    "chipsliquor.com": 6,
-    "woodencork.com": 6,
-    "dewinespot.co": 6,
-    "elcerritoliquor.com": 6,
-    "www.thebarreltap.com": 6,
-    "blackbookspirits.com": 6,
-    "canawineco.com": 6,
-    "wheatleywineandspirits.com": 6,
-    "thebourbonconcierge.com": 6,
-    "jazzyswine.com": 6,
-    "hiproof.com": 6,
-    "mensjournalspirits.com": 6,
-    "primebarrel.com": 6,
-    "whiskeycaviar.com": 6,
-    "barrelshoppe.com": 14067,
-    "seelbachs.com": 6,
-    "therarewhiskeyshop.com": 6,
-    "blackwellswines.com": 6,
-    "bottleshopandtastingroom.com": 6,
-    "beveragewarehousemi.com": 6,
-    "nestorliquor.com": 6,
-    "3brothersliquor.com": 6,
-    "primetimeliquor.com": 6,
-    "missiontrailswineandspirits.com": 6,
-    "atozbev.com": 6,
-    "lovescotch.com": 6,
-    "www.kegnbottle.com": 6,
-    "www.missionliquor.com": 6,
-    "cellar.com": 6,
-    "sbspirit.com": 6,
-    "bondedbottleshop.com": 6,
-    "luekensliquors.com": 6,
-    "kybourbondirect.com": 6,
-    "theliquorbarn.com": 4,
-    "pbexpressliquor.com": 4,
-    "bittersandbottles.com": 6,
-    "theliquorbros.com": 6,
-    "mugenspirit.com": 6
+    "www.remedyliquor.com": 7,
+    "bourbonoutfitter.com": 7,
+    "sharedpour.com": 7,
+    "estatesliquor.com": 7,
+    "www.buymyliquor.com": 7,
+    "qualityliquorstore.com": 7,
+    "sipwhiskey.com": 7,
+    "dramfellows.com": 7,
+    "delmesaliquor.com": 7,
+    "chipsliquor.com": 7,
+    "woodencork.com": 7,
+    "dewinespot.co": 7,
+    "elcerritoliquor.com": 7,
+    "www.thebarreltap.com": 7,
+    "blackbookspirits.com": 7,
+    "canawineco.com": 7,
+    "wheatleywineandspirits.com": 7,
+    "thebourbonconcierge.com": 7,
+    "jazzyswine.com": 7,
+    "hiproof.com": 7,
+    "mensjournalspirits.com": 7,
+    "primebarrel.com": 7,
+    "whiskeycaviar.com": 7,
+    "barrelshoppe.com": 14068,
+    "seelbachs.com": 7,
+    "therarewhiskeyshop.com": 7,
+    "blackwellswines.com": 7,
+    "bottleshopandtastingroom.com": 7,
+    "beveragewarehousemi.com": 7,
+    "nestorliquor.com": 7,
+    "3brothersliquor.com": 7,
+    "primetimeliquor.com": 7,
+    "missiontrailswineandspirits.com": 7,
+    "atozbev.com": 7,
+    "lovescotch.com": 7,
+    "www.kegnbottle.com": 7,
+    "www.missionliquor.com": 7,
+    "cellar.com": 7,
+    "sbspirit.com": 7,
+    "bondedbottleshop.com": 7,
+    "luekensliquors.com": 7,
+    "kybourbondirect.com": 7,
+    "theliquorbarn.com": 5,
+    "pbexpressliquor.com": 5,
+    "bittersandbottles.com": 7,
+    "theliquorbros.com": 7,
+    "mugenspirit.com": 7
   },
   "last_run": {
-    "utc": "2026-12-12T01:25:17+00:00",
+    "utc": "2026-12-12T01:30:19+00:00",
     "version": "5.4.2",
-    "duration_s": 235.4,
+    "duration_s": 235.5,
     "shops_total": 47,
     "shops_reached": 0,
     "feeds_visible": 0,
@@ -188,19 +188,19 @@
         "HTTP 403"
       ],
       [
-        "De Wine Spot",
+        "Estates Liquor",
         "HTTP 403"
       ],
       [
-        "Whiskey Caviar",
+        "Cellar.com (Schneider's of Capitol Hill)",
         "HTTP 403"
       ],
       [
-        "Mission Trails Wine & Spirits",
+        "Nestor Liquor",
         "HTTP 403"
       ],
       [
-        "Prime Barrel",
+        "Chips Liquor",
         "HTTP 403"
       ],
       [
@@ -208,35 +208,7 @@
         "HTTP 403"
       ],
       [
-        "Sip Whiskey",
-        "HTTP 403"
-      ],
-      [
-        "Keg N Bottle",
-        "HTTP 403"
-      ],
-      [
-        "Wooden Cork",
-        "HTTP 403"
-      ],
-      [
-        "El Cerrito Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Prime Time Liquor",
-        "HTTP 403"
-      ],
-      [
-        "Mission Wine & Spirits",
-        "HTTP 403"
-      ],
-      [
-        "Jazzy's Wine",
-        "HTTP 403"
-      ],
-      [
-        "Wheatley Wine & Spirits",
+        "The Bourbon Concierge",
         "HTTP 403"
       ],
       [
@@ -244,67 +216,47 @@
         "HTTP 403"
       ],
       [
-        "Estates Liquor",
+        "The Liquor Bros",
         "HTTP 403"
       ],
       [
-        "Hi Proof",
+        "Wooden Cork",
+        "HTTP 403"
+      ],
+      [
+        "Keg N Bottle",
+        "HTTP 403"
+      ],
+      [
+        "3 Brothers Liquor",
         "HTTP 403"
       ],
       [
         "Lueken's Liquors",
-        "run budget"
+        "HTTP 403"
       ],
       [
-        "Barrel Shoppe",
-        "run budget"
+        "Mission Wine & Spirits",
+        "HTTP 403"
       ],
       [
         "Blackbook Spirits",
-        "run budget"
-      ],
-      [
-        "The Barrel Tap",
-        "run budget"
-      ],
-      [
-        "AtoZBev",
-        "run budget"
-      ],
-      [
-        "Blackwell's Wines & Spirits",
-        "run budget"
+        "HTTP 403"
       ],
       [
         "Del Mesa Liquor",
-        "run budget"
+        "HTTP 403"
       ],
       [
-        "The Liquor Bros",
-        "run budget"
-      ],
-      [
-        "Nestor Liquor",
-        "run budget"
-      ],
-      [
-        "Chips Liquor",
-        "run budget"
+        "Whiskey Caviar",
+        "HTTP 403"
       ],
       [
         "SharedPour",
         "run budget"
       ],
       [
-        "Men's Journal Spirits",
-        "run budget"
-      ],
-      [
-        "LoveScotch",
-        "run budget"
-      ],
-      [
-        "Remedy Liquor",
+        "El Cerrito Liquor",
         "run budget"
       ],
       [
@@ -312,7 +264,7 @@
         "run budget"
       ],
       [
-        "3 Brothers Liquor",
+        "Prime Barrel",
         "run budget"
       ],
       [
@@ -320,19 +272,31 @@
         "run budget"
       ],
       [
-        "The Bourbon Concierge",
+        "LoveScotch",
         "run budget"
       ],
       [
-        "Cellar.com (Schneider's of Capitol Hill)",
+        "Barrel Shoppe",
         "run budget"
       ],
       [
-        "Cana Wine",
+        "De Wine Spot",
         "run budget"
       ],
       [
-        "Bottle Shop & Tasting Room",
+        "Wheatley Wine & Spirits",
+        "run budget"
+      ],
+      [
+        "AtoZBev",
+        "run budget"
+      ],
+      [
+        "Men's Journal Spirits",
+        "run budget"
+      ],
+      [
+        "The Barrel Tap",
         "run budget"
       ],
       [
@@ -340,7 +304,43 @@
         "run budget"
       ],
       [
+        "Sip Whiskey",
+        "run budget"
+      ],
+      [
+        "Prime Time Liquor",
+        "run budget"
+      ],
+      [
+        "Blackwell's Wines & Spirits",
+        "run budget"
+      ],
+      [
         "KY Bourbon Direct",
+        "run budget"
+      ],
+      [
+        "Cana Wine",
+        "run budget"
+      ],
+      [
+        "Hi Proof",
+        "run budget"
+      ],
+      [
+        "Bottle Shop & Tasting Room",
+        "run budget"
+      ],
+      [
+        "Mission Trails Wine & Spirits",
+        "run budget"
+      ],
+      [
+        "Jazzy's Wine",
+        "run budget"
+      ],
+      [
+        "Remedy Liquor",
         "run budget"
       ]
     ],
@@ -468,14 +468,6 @@
     }
   },
   "run_history": [
-    [
-      "12-11 17:05",
-      46,
-      47,
-      0,
-      168.0,
-      0
-    ],
     [
       "12-11 17:10",
       46,
@@ -1266,6 +1258,14 @@
       47,
       0,
       235.4,
+      0
+    ],
+    [
+      "12-12 01:30",
+      0,
+      47,
+      0,
+      235.5,
       0
     ]
   ],
