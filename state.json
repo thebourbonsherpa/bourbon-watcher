@@ -150,9 +150,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-18T08:45:22+00:00",
+    "utc": "2026-12-18T08:48:31+00:00",
     "version": "5.4.2",
-    "duration_s": 175.3,
+    "duration_s": 175.2,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -188,8 +188,8 @@
         "low_in_stock": 649.0
       },
       "William Larue Weller (WLW)": {
-        "listings": 50,
-        "in_stock": 45,
+        "listings": 52,
+        "in_stock": 47,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
@@ -1079,11 +1079,11 @@
       0
     ],
     [
-      "12-18 08:45",
+      "12-18 08:48",
       46,
       47,
       0,
-      175.3,
+      175.2,
       0
     ]
   ],
