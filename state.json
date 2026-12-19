@@ -28,11 +28,11 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 799.99
+      "price": 649.99
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1499.99
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -56,7 +56,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -67,8 +67,8 @@
       "price": 2999.99
     },
     "13th Colony Double Oaked": {
-      "available": true,
-      "price": 879.99
+      "available": false,
+      "price": null
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
@@ -99,7 +99,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 38,
+  "suggest_cursor": 6,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -124,7 +124,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 16152,
+    "barrelshoppe.com": 16153,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -150,9 +150,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-19T07:35:39+00:00",
+    "utc": "2026-12-19T07:40:23+00:00",
     "version": "5.4.2",
-    "duration_s": 168.3,
+    "duration_s": 175.0,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -176,20 +176,20 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 48,
-        "in_stock": 40,
+        "listings": 41,
+        "in_stock": 33,
         "under_cap": 0,
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 52,
-        "in_stock": 45,
+        "listings": 35,
+        "in_stock": 29,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 43,
-        "in_stock": 38,
+        "listings": 25,
+        "in_stock": 20,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
@@ -200,14 +200,14 @@
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 39,
-        "in_stock": 24,
+        "listings": 22,
+        "in_stock": 15,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 36,
-        "in_stock": 27,
+        "listings": 19,
+        "in_stock": 18,
         "under_cap": 0,
         "low_in_stock": 525.0
       },
@@ -224,20 +224,20 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 3,
+        "listings": 5,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 2999.99
       },
       "13th Colony Double Oaked": {
-        "listings": 2,
-        "in_stock": 1,
+        "listings": 1,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 879.99
+        "low_in_stock": null
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 3,
-        "in_stock": 2,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
@@ -255,7 +255,7 @@
       },
       "Evan Williams 23 Year (2026)": {
         "listings": 3,
-        "in_stock": 3,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
@@ -266,34 +266,26 @@
         "low_in_stock": 269.99
       },
       "Master's Keep Beacon": {
-        "listings": 5,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 799.99
+        "low_in_stock": 649.99
       },
       "Russell's Reserve 15": {
-        "listings": 3,
-        "in_stock": 2,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 1499.99
+        "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 7,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "12-18 23:20",
-      46,
-      47,
-      0,
-      175.4,
-      0
-    ],
     [
       "12-18 23:25",
       46,
@@ -1084,6 +1076,14 @@
       47,
       0,
       168.3,
+      0
+    ],
+    [
+      "12-19 07:40",
+      46,
+      47,
+      0,
+      175.0,
       0
     ]
   ],
