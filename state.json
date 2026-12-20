@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-20T00:20:23+00:00",
+    "utc": "2026-12-20T00:23:32+00:00",
     "version": "5.4.2",
-    "duration_s": 174.8,
+    "duration_s": 175.3,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -181,8 +181,8 @@
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 44,
-        "in_stock": 37,
+        "listings": 43,
+        "in_stock": 36,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
@@ -1078,11 +1078,11 @@
       0
     ],
     [
-      "12-20 00:20",
+      "12-20 00:23",
       46,
       47,
       0,
-      174.8,
+      175.3,
       0
     ]
   ],
