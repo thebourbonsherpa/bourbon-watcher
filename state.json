@@ -47,7 +47,7 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 789.0
+      "price": 789.95
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -63,7 +63,7 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2469.0
+      "price": 2499.99
     },
     "13th Colony Double Oaked": {
       "available": true,
@@ -82,8 +82,8 @@
       "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 979.0
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
@@ -98,7 +98,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 33,
+  "suggest_cursor": 35,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -123,7 +123,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 16559,
+    "barrelshoppe.com": 16556,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-20T18:10:23+00:00",
+    "utc": "2026-12-20T18:13:26+00:00",
     "version": "5.4.2",
-    "duration_s": 168.5,
+    "duration_s": 168.8,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -175,38 +175,38 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 56,
-        "in_stock": 49,
+        "listings": 51,
+        "in_stock": 44,
         "under_cap": 0,
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 59,
-        "in_stock": 53,
+        "listings": 51,
+        "in_stock": 45,
         "under_cap": 0,
-        "low_in_stock": 789.0
+        "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 47,
-        "in_stock": 41,
+        "listings": 41,
+        "in_stock": 35,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 12,
-        "in_stock": 10,
+        "listings": 11,
+        "in_stock": 9,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 38,
-        "in_stock": 29,
+        "listings": 35,
+        "in_stock": 26,
         "under_cap": 0,
         "low_in_stock": 1799.99
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 30,
-        "in_stock": 28,
+        "listings": 27,
+        "in_stock": 25,
         "under_cap": 0,
         "low_in_stock": 525.0
       },
@@ -223,10 +223,10 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 5,
-        "in_stock": 3,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 2469.0
+        "low_in_stock": 2499.99
       },
       "13th Colony Double Oaked": {
         "listings": 2,
@@ -241,10 +241,10 @@
         "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 1,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 979.0
+        "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
         "listings": 12,
@@ -277,7 +277,7 @@
         "low_in_stock": 1399.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 4,
+        "listings": 5,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1999.99
@@ -285,6 +285,30 @@
     }
   },
   "run_history": [
+    [
+      "12-20 09:00",
+      46,
+      47,
+      0,
+      175.3,
+      0
+    ],
+    [
+      "12-20 09:05",
+      46,
+      47,
+      0,
+      175.3,
+      0
+    ],
+    [
+      "12-20 09:10",
+      46,
+      47,
+      0,
+      167.9,
+      0
+    ],
     [
       "12-20 09:15",
       46,
@@ -1054,35 +1078,11 @@
       0
     ],
     [
-      "12-20 17:55",
+      "12-20 18:13",
       46,
       47,
       0,
-      167.7,
-      0
-    ],
-    [
-      "12-20 18:00",
-      46,
-      47,
-      0,
-      175.7,
-      0
-    ],
-    [
-      "12-20 18:05",
-      46,
-      47,
-      0,
-      179.7,
-      0
-    ],
-    [
-      "12-20 18:10",
-      46,
-      47,
-      0,
-      168.5,
+      168.8,
       0
     ]
   ],
