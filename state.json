@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-21T19:20:22+00:00",
+    "utc": "2026-12-21T19:23:53+00:00",
     "version": "5.4.2",
-    "duration_s": 175.4,
+    "duration_s": 175.2,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -181,14 +181,14 @@
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 71,
-        "in_stock": 65,
+        "listings": 67,
+        "in_stock": 61,
         "under_cap": 0,
         "low_in_stock": 649.0
       },
       "William Larue Weller (WLW)": {
-        "listings": 64,
-        "in_stock": 57,
+        "listings": 61,
+        "in_stock": 54,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
@@ -1078,11 +1078,11 @@
       0
     ],
     [
-      "12-21 19:20",
+      "12-21 19:23",
       46,
       47,
       0,
-      175.4,
+      175.2,
       0
     ]
   ],
