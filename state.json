@@ -47,7 +47,7 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 789.95
+      "price": 649.0
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-22T07:55:21+00:00",
+    "utc": "2026-12-22T07:58:53+00:00",
     "version": "5.4.2",
-    "duration_s": 175.1,
+    "duration_s": 176.2,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -181,14 +181,14 @@
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 68,
-        "in_stock": 62,
+        "listings": 67,
+        "in_stock": 61,
         "under_cap": 0,
-        "low_in_stock": 789.95
+        "low_in_stock": 649.0
       },
       "William Larue Weller (WLW)": {
-        "listings": 61,
-        "in_stock": 54,
+        "listings": 60,
+        "in_stock": 53,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
@@ -1078,11 +1078,11 @@
       0
     ],
     [
-      "12-22 07:55",
+      "12-22 07:58",
       46,
       47,
       0,
-      175.1,
+      176.2,
       0
     ]
   ],
