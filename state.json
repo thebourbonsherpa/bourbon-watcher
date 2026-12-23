@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "in_stock": {
     "https://primetimeliquor.com/products/a-h-hirsch-1974-16-year-straight-bourbon-whiskey-gold-foil-750ml": true,
     "https://woodencork.com/products/w-l-weller-700ml-12-year-bourbon": true,
@@ -31,11 +31,11 @@
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1299.99
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
-      "price": 1699.99
+      "price": 1999.99
     },
     "William Larue Weller (WLW)": {
       "available": true,
@@ -47,7 +47,7 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 789.0
+      "price": 789.95
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -63,7 +63,7 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2469.0
+      "price": 2999.99
     },
     "13th Colony Double Oaked": {
       "available": true,
@@ -82,8 +82,8 @@
       "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 979.0
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
@@ -98,7 +98,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 29,
+  "suggest_cursor": 44,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -123,7 +123,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 17176,
+    "barrelshoppe.com": 17177,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -149,9 +149,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-22T23:55:19+00:00",
+    "utc": "2026-12-23T00:00:31+00:00",
     "version": "5.4.2",
-    "duration_s": 168.3,
+    "duration_s": 176.2,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -175,38 +175,38 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 67,
-        "in_stock": 59,
+        "listings": 51,
+        "in_stock": 43,
         "under_cap": 0,
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 64,
-        "in_stock": 58,
+        "listings": 46,
+        "in_stock": 40,
         "under_cap": 0,
-        "low_in_stock": 789.0
+        "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 50,
-        "in_stock": 43,
+        "listings": 41,
+        "in_stock": 34,
         "under_cap": 0,
         "low_in_stock": 999.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 14,
-        "in_stock": 12,
+        "listings": 9,
+        "in_stock": 7,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 38,
-        "in_stock": 30,
+        "listings": 35,
+        "in_stock": 18,
         "under_cap": 0,
         "low_in_stock": 1799.99
       },
       "Old Rip Van Winkle 10 Year": {
         "listings": 31,
-        "in_stock": 29,
+        "in_stock": 22,
         "under_cap": 0,
         "low_in_stock": 525.0
       },
@@ -223,38 +223,38 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 6,
-        "in_stock": 4,
+        "listings": 4,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 2469.0
+        "low_in_stock": 2999.99
       },
       "13th Colony Double Oaked": {
-        "listings": 2,
-        "in_stock": 2,
+        "listings": 0,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 879.99
+        "low_in_stock": null
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 3,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 5,
-        "in_stock": 3,
+        "listings": 1,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 979.0
+        "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 15,
-        "in_stock": 10,
+        "listings": 13,
+        "in_stock": 9,
         "under_cap": 0,
         "low_in_stock": 469.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 4,
-        "in_stock": 4,
+        "listings": 2,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
@@ -266,33 +266,25 @@
       },
       "Master's Keep Beacon": {
         "listings": 5,
-        "in_stock": 4,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Russell's Reserve 15": {
-        "listings": 5,
-        "in_stock": 4,
-        "under_cap": 0,
-        "low_in_stock": 1299.99
-      },
-      "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 6,
-        "in_stock": 3,
+        "listings": 3,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1699.99
+      },
+      "Mister Sam Tribute (Batch 3 or 4)": {
+        "listings": 5,
+        "in_stock": 1,
+        "under_cap": 0,
+        "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "12-22 15:41",
-      46,
-      47,
-      0,
-      175.2,
-      0
-    ],
     [
       "12-22 15:45",
       46,
@@ -1083,6 +1075,14 @@
       47,
       0,
       168.3,
+      0
+    ],
+    [
+      "12-23 00:00",
+      46,
+      47,
+      0,
+      176.2,
       0
     ]
   ],
