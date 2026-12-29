@@ -32,7 +32,7 @@
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1499.99
+      "price": 1399.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -64,7 +64,7 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2999.99
+      "price": 2499.99
     },
     "13th Colony Double Oaked": {
       "available": true,
@@ -72,7 +72,7 @@
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 699.99
+      "price": 749.99
     },
     "Mugen Kuko": {
       "available": true,
@@ -99,7 +99,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 40,
+  "suggest_cursor": 34,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -124,7 +124,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 18969,
+    "barrelshoppe.com": 18978,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -150,9 +150,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-29T06:29:03+00:00",
+    "utc": "2026-12-29T06:32:15+00:00",
     "version": "5.4.2",
-    "duration_s": 175.3,
+    "duration_s": 168.6,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -188,28 +188,28 @@
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 48,
-        "in_stock": 41,
+        "listings": 45,
+        "in_stock": 38,
         "under_cap": 0,
         "low_in_stock": 999.0
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 9,
-        "in_stock": 7,
+        "listings": 11,
+        "in_stock": 9,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 38,
-        "in_stock": 23,
+        "listings": 34,
+        "in_stock": 25,
         "under_cap": 0,
         "low_in_stock": 1799.99
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 34,
-        "in_stock": 24,
+        "listings": 26,
+        "in_stock": 22,
         "under_cap": 0,
-        "low_in_stock": 699.99
+        "low_in_stock": 749.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -224,10 +224,10 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 3,
-        "in_stock": 1,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 2999.99
+        "low_in_stock": 2499.99
       },
       "13th Colony Double Oaked": {
         "listings": 1,
@@ -248,8 +248,8 @@
         "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 13,
-        "in_stock": 9,
+        "listings": 12,
+        "in_stock": 8,
         "under_cap": 0,
         "low_in_stock": 469.99
       },
@@ -260,25 +260,25 @@
         "low_in_stock": 799.99
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 12,
-        "in_stock": 6,
+        "listings": 11,
+        "in_stock": 5,
         "under_cap": 1,
         "low_in_stock": 269.99
       },
       "Master's Keep Beacon": {
-        "listings": 6,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Russell's Reserve 15": {
         "listings": 4,
-        "in_stock": 2,
+        "in_stock": 3,
         "under_cap": 0,
-        "low_in_stock": 1499.99
+        "low_in_stock": 1399.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 6,
+        "listings": 3,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1999.99
@@ -286,78 +286,6 @@
     }
   },
   "run_history": [
-    [
-      "12-28 21:25",
-      46,
-      47,
-      0,
-      175.5,
-      0
-    ],
-    [
-      "12-28 21:30",
-      46,
-      47,
-      0,
-      167.8,
-      0
-    ],
-    [
-      "12-28 21:35",
-      46,
-      47,
-      0,
-      175.0,
-      0
-    ],
-    [
-      "12-28 21:40",
-      46,
-      47,
-      0,
-      175.8,
-      0
-    ],
-    [
-      "12-28 21:45",
-      46,
-      47,
-      0,
-      168.1,
-      0
-    ],
-    [
-      "12-28 21:50",
-      46,
-      47,
-      0,
-      176.7,
-      0
-    ],
-    [
-      "12-28 21:55",
-      46,
-      47,
-      0,
-      175.2,
-      0
-    ],
-    [
-      "12-28 22:00",
-      46,
-      47,
-      0,
-      176.3,
-      0
-    ],
-    [
-      "12-28 22:05",
-      46,
-      47,
-      0,
-      168.0,
-      0
-    ],
     [
       "12-28 22:10",
       46,
@@ -1079,11 +1007,83 @@
       0
     ],
     [
-      "12-29 06:29",
+      "12-29 05:45",
       46,
       47,
       0,
       175.3,
+      0
+    ],
+    [
+      "12-29 05:50",
+      46,
+      47,
+      0,
+      175.1,
+      0
+    ],
+    [
+      "12-29 05:55",
+      46,
+      47,
+      0,
+      175.7,
+      0
+    ],
+    [
+      "12-29 06:00",
+      46,
+      47,
+      0,
+      167.9,
+      0
+    ],
+    [
+      "12-29 06:05",
+      46,
+      47,
+      0,
+      175.1,
+      0
+    ],
+    [
+      "12-29 06:10",
+      46,
+      47,
+      0,
+      175.7,
+      0
+    ],
+    [
+      "12-29 06:15",
+      46,
+      47,
+      0,
+      167.9,
+      0
+    ],
+    [
+      "12-29 06:20",
+      46,
+      47,
+      0,
+      175.7,
+      0
+    ],
+    [
+      "12-29 06:25",
+      46,
+      47,
+      0,
+      175.5,
+      0
+    ],
+    [
+      "12-29 06:32",
+      46,
+      47,
+      0,
+      168.6,
       0
     ]
   ],
