@@ -68,7 +68,7 @@
     },
     "13th Colony Double Oaked": {
       "available": true,
-      "price": 879.99
+      "price": 725.0
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
@@ -99,7 +99,7 @@
       "price": 799.99
     }
   },
-  "suggest_cursor": 7,
+  "suggest_cursor": 9,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -124,7 +124,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 18995,
+    "barrelshoppe.com": 18992,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -150,9 +150,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-29T08:43:40+00:00",
+    "utc": "2026-12-29T08:46:52+00:00",
     "version": "5.4.2",
-    "duration_s": 175.2,
+    "duration_s": 176.4,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -176,20 +176,20 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 40,
-        "in_stock": 30,
+        "listings": 41,
+        "in_stock": 31,
         "under_cap": 0,
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 42,
-        "in_stock": 36,
+        "listings": 46,
+        "in_stock": 40,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 32,
-        "in_stock": 25,
+        "listings": 36,
+        "in_stock": 29,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
@@ -200,14 +200,14 @@
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 23,
-        "in_stock": 16,
+        "listings": 25,
+        "in_stock": 18,
         "under_cap": 0,
         "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 18,
-        "in_stock": 15,
+        "listings": 20,
+        "in_stock": 17,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
@@ -248,8 +248,8 @@
         "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 13,
-        "in_stock": 9,
+        "listings": 14,
+        "in_stock": 10,
         "under_cap": 0,
         "low_in_stock": 469.99
       },
@@ -266,8 +266,8 @@
         "low_in_stock": 269.99
       },
       "Master's Keep Beacon": {
-        "listings": 3,
-        "in_stock": 2,
+        "listings": 4,
+        "in_stock": 3,
         "under_cap": 0,
         "low_in_stock": 649.99
       },
@@ -286,6 +286,30 @@
     }
   },
   "run_history": [
+    [
+      "12-28 23:21",
+      46,
+      47,
+      0,
+      168.0,
+      0
+    ],
+    [
+      "12-28 23:25",
+      46,
+      47,
+      0,
+      175.6,
+      0
+    ],
+    [
+      "12-28 23:30",
+      46,
+      47,
+      0,
+      175.8,
+      0
+    ],
     [
       "12-28 23:35",
       46,
@@ -1047,15 +1071,7 @@
       0
     ],
     [
-      "12-29 08:20",
-      46,
-      47,
-      0,
-      176.5,
-      0
-    ],
-    [
-      "12-29 08:25",
+      "12-29 08:40",
       46,
       47,
       0,
@@ -1063,27 +1079,11 @@
       0
     ],
     [
-      "12-29 08:30",
+      "12-29 08:46",
       46,
       47,
       0,
-      168.2,
-      0
-    ],
-    [
-      "12-29 08:35",
-      46,
-      47,
-      0,
-      174.9,
-      0
-    ],
-    [
-      "12-29 08:43",
-      46,
-      47,
-      0,
-      175.2,
+      176.4,
       0
     ]
   ],
