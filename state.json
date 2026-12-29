@@ -150,9 +150,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-29T18:25:20+00:00",
+    "utc": "2026-12-29T18:28:31+00:00",
     "version": "5.4.2",
-    "duration_s": 176.4,
+    "duration_s": 175.2,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -254,7 +254,7 @@
         "low_in_stock": 469.99
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 5,
+        "listings": 4,
         "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
@@ -1079,11 +1079,11 @@
       0
     ],
     [
-      "12-29 18:25",
+      "12-29 18:28",
       46,
       47,
       0,
-      176.4,
+      175.2,
       0
     ]
   ],
