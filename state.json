@@ -29,11 +29,11 @@
   "bottle_state": {
     "Master's Keep Beacon": {
       "available": true,
-      "price": 799.99
+      "price": 649.99
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1399.99
+      "price": 1699.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
@@ -41,7 +41,7 @@
     },
     "William Larue Weller (WLW)": {
       "available": true,
-      "price": 999.0
+      "price": 899.99
     },
     "King of Kentucky (single barrel)": {
       "available": true,
@@ -57,7 +57,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1799.99
+      "price": 1799.88
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -65,15 +65,15 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2499.99
+      "price": 2999.99
     },
     "13th Colony Double Oaked": {
-      "available": true,
-      "price": 879.99
+      "available": false,
+      "price": null
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 749.99
+      "price": 699.99
     },
     "Mugen Kuko": {
       "available": true,
@@ -96,11 +96,11 @@
       "price": 269.99
     },
     "Evan Williams 23 Year (2026)": {
-      "available": true,
-      "price": 1049.99
+      "available": false,
+      "price": null
     }
   },
-  "suggest_cursor": 37,
+  "suggest_cursor": 5,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -125,7 +125,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 19467,
+    "barrelshoppe.com": 19468,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -151,9 +151,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2026-12-31T00:20:19+00:00",
+    "utc": "2026-12-31T00:25:16+00:00",
     "version": "5.4.2",
-    "duration_s": 167.6,
+    "duration_s": 174.8,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -177,40 +177,40 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 53,
-        "in_stock": 43,
+        "listings": 39,
+        "in_stock": 29,
         "under_cap": 0,
         "low_in_stock": 1050.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 63,
-        "in_stock": 56,
+        "listings": 39,
+        "in_stock": 32,
         "under_cap": 0,
         "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 52,
-        "in_stock": 44,
+        "listings": 33,
+        "in_stock": 25,
         "under_cap": 0,
-        "low_in_stock": 999.0
+        "low_in_stock": 899.99
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 12,
-        "in_stock": 10,
+        "listings": 8,
+        "in_stock": 6,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 34,
-        "in_stock": 25,
+        "listings": 25,
+        "in_stock": 12,
         "under_cap": 0,
-        "low_in_stock": 1799.99
+        "low_in_stock": 1799.88
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 26,
-        "in_stock": 23,
+        "listings": 23,
+        "in_stock": 15,
         "under_cap": 0,
-        "low_in_stock": 749.99
+        "low_in_stock": 699.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -225,20 +225,20 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 4,
-        "in_stock": 2,
-        "under_cap": 0,
-        "low_in_stock": 2499.99
-      },
-      "13th Colony Double Oaked": {
-        "listings": 2,
+        "listings": 5,
         "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 879.99
+        "low_in_stock": 2999.99
+      },
+      "13th Colony Double Oaked": {
+        "listings": 1,
+        "in_stock": 0,
+        "under_cap": 0,
+        "low_in_stock": null
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
@@ -256,30 +256,30 @@
       },
       "Evan Williams 23 Year (2026)": {
         "listings": 3,
-        "in_stock": 2,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 1049.99
+        "low_in_stock": null
       },
       "Four Roses Limited Edition 2026": {
-        "listings": 14,
-        "in_stock": 7,
+        "listings": 13,
+        "in_stock": 6,
         "under_cap": 2,
         "low_in_stock": 269.99
       },
       "Master's Keep Beacon": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 5,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 799.99
+        "low_in_stock": 649.99
       },
       "Russell's Reserve 15": {
-        "listings": 4,
-        "in_stock": 3,
+        "listings": 2,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 1399.99
+        "low_in_stock": 1699.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 5,
+        "listings": 3,
         "in_stock": 1,
         "under_cap": 0,
         "low_in_stock": 1999.99
@@ -287,14 +287,6 @@
     }
   },
   "run_history": [
-    [
-      "12-30 16:05",
-      46,
-      47,
-      0,
-      175.3,
-      0
-    ],
     [
       "12-30 16:10",
       46,
@@ -1085,6 +1077,14 @@
       47,
       0,
       167.6,
+      0
+    ],
+    [
+      "12-31 00:25",
+      46,
+      47,
+      0,
+      174.8,
       0
     ]
   ],
