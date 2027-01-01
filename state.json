@@ -37,11 +37,11 @@
     },
     "Russell's Reserve 15": {
       "available": true,
-      "price": 1184.0
+      "price": 1499.99
     },
     "Mister Sam Tribute (Batch 3 or 4)": {
       "available": true,
-      "price": 1249.0
+      "price": 1999.99
     },
     "William Larue Weller (WLW)": {
       "available": true,
@@ -53,7 +53,7 @@
     },
     "George T. Stagg (GTS)": {
       "available": true,
-      "price": 649.0
+      "price": 789.95
     },
     "Jack Daniel's Coy Hill (2021 or 2024)": {
       "available": true,
@@ -61,7 +61,7 @@
     },
     "Pappy Van Winkle 15": {
       "available": true,
-      "price": 1779.0
+      "price": 1799.99
     },
     "Mugen Nobunaga": {
       "available": false,
@@ -69,15 +69,15 @@
     },
     "William Heavenhill 19 (WHH19, 2025)": {
       "available": true,
-      "price": 2469.0
+      "price": 2999.99
     },
     "13th Colony Double Oaked": {
       "available": true,
-      "price": 725.0
+      "price": 879.99
     },
     "Old Rip Van Winkle 10 Year": {
       "available": true,
-      "price": 679.95
+      "price": 699.99
     },
     "Mugen Kuko": {
       "available": true,
@@ -88,8 +88,8 @@
       "price": 899.99
     },
     "Wild Turkey 101 8 Year (1981-87)": {
-      "available": true,
-      "price": 979.0
+      "available": false,
+      "price": null
     },
     "Old Forester Birthday Bourbon 2026": {
       "available": true,
@@ -101,10 +101,10 @@
     },
     "Evan Williams 23 Year (2026)": {
       "available": true,
-      "price": 999.99
+      "price": 1049.99
     }
   },
-  "suggest_cursor": 25,
+  "suggest_cursor": 40,
   "shop_misses": {
     "www.remedyliquor.com": 0,
     "bourbonoutfitter.com": 0,
@@ -129,7 +129,7 @@
     "mensjournalspirits.com": 0,
     "primebarrel.com": 0,
     "whiskeycaviar.com": 0,
-    "barrelshoppe.com": 20002,
+    "barrelshoppe.com": 20003,
     "seelbachs.com": 0,
     "therarewhiskeyshop.com": 0,
     "blackwellswines.com": 0,
@@ -155,9 +155,9 @@
     "mugenspirit.com": 0
   },
   "last_run": {
-    "utc": "2027-01-01T21:25:13+00:00",
+    "utc": "2027-01-01T21:30:20+00:00",
     "version": "5.4.2",
-    "duration_s": 168.2,
+    "duration_s": 175.8,
     "shops_total": 47,
     "shops_reached": 46,
     "feeds_visible": 46,
@@ -181,40 +181,40 @@
     "telegram_failures": 0,
     "bottles": {
       "King of Kentucky (single barrel)": {
-        "listings": 77,
-        "in_stock": 65,
+        "listings": 50,
+        "in_stock": 38,
         "under_cap": 2,
         "low_in_stock": 399.0
       },
       "George T. Stagg (GTS)": {
-        "listings": 80,
-        "in_stock": 73,
+        "listings": 56,
+        "in_stock": 49,
         "under_cap": 0,
-        "low_in_stock": 649.0
+        "low_in_stock": 789.95
       },
       "William Larue Weller (WLW)": {
-        "listings": 69,
-        "in_stock": 61,
+        "listings": 49,
+        "in_stock": 41,
         "under_cap": 0,
         "low_in_stock": 999.0
       },
       "Jack Daniel's Coy Hill (2021 or 2024)": {
-        "listings": 21,
-        "in_stock": 19,
+        "listings": 9,
+        "in_stock": 7,
         "under_cap": 0,
         "low_in_stock": 500.99
       },
       "Pappy Van Winkle 15": {
-        "listings": 38,
-        "in_stock": 31,
+        "listings": 39,
+        "in_stock": 23,
         "under_cap": 0,
-        "low_in_stock": 1779.0
+        "low_in_stock": 1799.99
       },
       "Old Rip Van Winkle 10 Year": {
-        "listings": 26,
-        "in_stock": 22,
+        "listings": 33,
+        "in_stock": 24,
         "under_cap": 0,
-        "low_in_stock": 679.95
+        "low_in_stock": 699.99
       },
       "Mugen Nobunaga": {
         "listings": 3,
@@ -229,40 +229,40 @@
         "low_in_stock": 169.0
       },
       "William Heavenhill 19 (WHH19, 2025)": {
-        "listings": 8,
-        "in_stock": 6,
+        "listings": 3,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 2469.0
+        "low_in_stock": 2999.99
       },
       "13th Colony Double Oaked": {
-        "listings": 6,
-        "in_stock": 6,
+        "listings": 1,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 725.0
+        "low_in_stock": 879.99
       },
       "Jack Daniel's 14 Year (Batch 1)": {
-        "listings": 5,
-        "in_stock": 4,
+        "listings": 3,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 899.99
       },
       "Wild Turkey 101 8 Year (1981-87)": {
-        "listings": 7,
-        "in_stock": 6,
+        "listings": 1,
+        "in_stock": 0,
         "under_cap": 0,
-        "low_in_stock": 979.0
+        "low_in_stock": null
       },
       "Old Forester Birthday Bourbon 2026": {
-        "listings": 21,
-        "in_stock": 16,
+        "listings": 17,
+        "in_stock": 13,
         "under_cap": 3,
         "low_in_stock": 249.0
       },
       "Evan Williams 23 Year (2026)": {
-        "listings": 5,
-        "in_stock": 4,
+        "listings": 3,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 999.99
+        "low_in_stock": 1049.99
       },
       "Four Roses Limited Edition 2026": {
         "listings": 13,
@@ -271,34 +271,26 @@
         "low_in_stock": 269.99
       },
       "Master's Keep Beacon": {
-        "listings": 6,
-        "in_stock": 5,
+        "listings": 5,
+        "in_stock": 2,
         "under_cap": 0,
         "low_in_stock": 799.99
       },
       "Russell's Reserve 15": {
-        "listings": 8,
-        "in_stock": 7,
+        "listings": 4,
+        "in_stock": 2,
         "under_cap": 0,
-        "low_in_stock": 1184.0
+        "low_in_stock": 1499.99
       },
       "Mister Sam Tribute (Batch 3 or 4)": {
-        "listings": 8,
-        "in_stock": 6,
+        "listings": 6,
+        "in_stock": 1,
         "under_cap": 0,
-        "low_in_stock": 1249.0
+        "low_in_stock": 1999.99
       }
     }
   },
   "run_history": [
-    [
-      "01-01 13:05",
-      0,
-      47,
-      0,
-      235.4,
-      0
-    ],
     [
       "01-01 13:10",
       0,
@@ -1089,6 +1081,14 @@
       47,
       0,
       168.2,
+      0
+    ],
+    [
+      "01-01 21:30",
+      46,
+      47,
+      0,
+      175.8,
       0
     ]
   ],
